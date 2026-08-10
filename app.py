@@ -11,7 +11,7 @@ st.title("🏠 Real Estate Data Analysis")
 st.write("Explore housing prices and market trends.")
 
 data = pd.DataFrame({
-    "City": ["London", "Manchester", "Birmingham", "Leeds", "Liverpool"],
+    "City": ["Daegu/대구", "Seoul/서울", "Busan/부산", "Pyeongtak/평택", "Seongnam/성남"],
     "Average Price": [525000, 285000, 250000, 240000, 210000]
 })
 
